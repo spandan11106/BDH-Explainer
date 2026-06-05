@@ -187,7 +187,7 @@ You can watch the three go-through demos here:
 - The model operates on **2D MRI slices** rather than full 3D volumes in a single forward pass
 - Training requires a **24 GB VRAM GPU** at minimum for the default architecture
 - Model checkpoints and preprocessed data must be downloaded separately due to GitHub file size limits
-- The visualizer backend requires local model weights for accurate results (falls back to random initialization otherwise)
+- The visualizer backend requires local model weights for accurate results (falls back to random initialization if otherwise)
 
 ### Future Scope
 
